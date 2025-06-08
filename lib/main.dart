@@ -1,0 +1,10 @@
+import 'package:advance_app/quiz.dart';
+import 'package:flutter/material.dart';
+
+
+
+void main() {
+  runApp(
+    Quiz()
+  );
+}
